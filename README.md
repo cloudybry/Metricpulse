@@ -1,4 +1,4 @@
-# MetricPulse 🚀
+# MetricPulse 
 
 MetricPulse is a cloud-native backend API for ingesting, querying, and exporting metrics — built with Spring Boot and simulated AWS S3 via local file storage.
 
@@ -37,4 +37,4 @@ Philippines
 
 BSIT Graduate Philippine Christian University
 
-Aspiring DevOps Engineer or Software Developer
+Aspiring DevOps Engineer/Software Developer
