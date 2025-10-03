@@ -33,8 +33,8 @@ Then Visit http://localhost:8080/swagger-ui/index.html
 
 Bryan John Berzabal
 
+BSIT Graduate | Philippine Christian University
+
 Philippines
 
-BSIT Graduate Philippine Christian University
-
-Aspiring DevOps Engineer/Software Developer
+Aspiring DevOps Engineer|Software Developer
