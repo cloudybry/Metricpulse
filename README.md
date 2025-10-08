@@ -33,7 +33,7 @@ Then Visit http://localhost:8080/swagger-ui/index.html
 
 Bryan John Berzabal
 
-BSIT Graduate | Philippine Christian University
+BSIT Fresh Graduate | Philippine Christian University
 
 Philippines
 
